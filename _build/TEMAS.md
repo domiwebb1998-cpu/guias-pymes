@@ -26,9 +26,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-11-23 · legal · Cómo contratar al primer empleado: obligaciones básicas del empleador
 - [x] 2026-11-25 · finanzas · Cómo cobrar cartera: recordatorios, acuerdos de pago y prevención
 - [x] 2026-11-27 · digital · Herramientas gratuitas para administrar una pyme
+- [x] 2026-11-30 · impuestos · Retención en la fuente explicada para dueños de negocio
 
 ## Pendientes
-- [ ] impuestos · Retención en la fuente explicada para dueños de negocio
 - [ ] formalizacion · Registro de marca ante la SIC: cuándo hacerlo y cómo funciona
 - [ ] ventas · Cómo escribir descripciones de producto que venden
 - [ ] finanzas · Presupuesto anual para una pyme: plantilla y pasos
