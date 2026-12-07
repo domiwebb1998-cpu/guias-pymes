@@ -29,9 +29,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-11-30 · impuestos · Retención en la fuente explicada para dueños de negocio
 - [x] 2026-12-02 · formalizacion · Registro de marca ante la SIC: cuándo hacerlo y cómo funciona
 - [x] 2026-12-04 · ventas · Cómo escribir descripciones de producto que venden
+- [x] 2026-12-07 · finanzas · Presupuesto anual para una pyme: plantilla y pasos
 
 ## Pendientes
-- [ ] finanzas · Presupuesto anual para una pyme: plantilla y pasos
 - [ ] operacion · Cómo elegir y negociar con proveedores
 - [ ] legal · Derecho de retracto y garantías: lo que exige el Estatuto del Consumidor
 - [ ] digital · Página web o solo redes sociales: qué le conviene a tu negocio
