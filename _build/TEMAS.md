@@ -30,9 +30,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-12-02 · formalizacion · Registro de marca ante la SIC: cuándo hacerlo y cómo funciona
 - [x] 2026-12-04 · ventas · Cómo escribir descripciones de producto que venden
 - [x] 2026-12-07 · finanzas · Presupuesto anual para una pyme: plantilla y pasos
+- [x] 2026-12-09 · operacion · Cómo elegir y negociar con proveedores
 
 ## Pendientes
-- [ ] operacion · Cómo elegir y negociar con proveedores
 - [ ] legal · Derecho de retracto y garantías: lo que exige el Estatuto del Consumidor
 - [ ] digital · Página web o solo redes sociales: qué le conviene a tu negocio
 - [ ] finanzas · Cómo pedir un crédito para tu negocio y qué evalúan las entidades
@@ -40,3 +40,13 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [ ] ventas · Programas de fidelización para negocios pequeños
 - [ ] operacion · Indicadores clave (KPI) que todo negocio pequeño debería medir
 - [ ] digital · Cómo aceptar pagos digitales: datáfono, links de pago y transferencias inmediatas
+- [ ] impuestos · Declaración de renta de persona natural con negocio: qué incluir
+- [ ] legal · Reglamento interno de trabajo: cuándo es obligatorio y qué debe tener
+- [ ] finanzas · Capital de trabajo: cómo calcular cuánto necesita tu negocio
+- [ ] ventas · Cómo fijar precios en temporada alta y promociones sin perder margen
+- [ ] operacion · Manual de procesos básico para que el negocio funcione sin ti
+- [ ] formalizacion · Renovación de la matrícula mercantil: plazos, costos y beneficios
+- [ ] digital · Cómo vender por Instagram y Facebook paso a paso
+- [ ] impuestos · IVA para pequeños negocios: responsables, tarifas y declaraciones
+- [ ] legal · Seguridad y salud en el trabajo (SG-SST) para microempresas
+- [ ] finanzas · Cómo calcular y pagar las prestaciones sociales de tus empleados
