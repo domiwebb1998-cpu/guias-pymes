@@ -31,9 +31,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-12-04 · ventas · Cómo escribir descripciones de producto que venden
 - [x] 2026-12-07 · finanzas · Presupuesto anual para una pyme: plantilla y pasos
 - [x] 2026-12-09 · operacion · Cómo elegir y negociar con proveedores
+- [x] 2026-12-11 · legal · Derecho de retracto y garantías: lo que exige el Estatuto del Consumidor
 
 ## Pendientes
-- [ ] legal · Derecho de retracto y garantías: lo que exige el Estatuto del Consumidor
 - [ ] digital · Página web o solo redes sociales: qué le conviene a tu negocio
 - [ ] finanzas · Cómo pedir un crédito para tu negocio y qué evalúan las entidades
 - [ ] impuestos · Documento soporte en compras a no obligados a facturar
