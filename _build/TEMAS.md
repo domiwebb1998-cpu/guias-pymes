@@ -34,9 +34,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-12-11 · legal · Derecho de retracto y garantías: lo que exige el Estatuto del Consumidor
 - [x] 2026-12-14 · digital · Página web o solo redes sociales: qué le conviene a tu negocio
 - [x] 2026-12-16 · finanzas · Cómo pedir un crédito para tu negocio y qué evalúan las entidades
+- [x] 2026-12-18 · impuestos · Documento soporte en compras a no obligados a facturar
 
 ## Pendientes
-- [ ] impuestos · Documento soporte en compras a no obligados a facturar
 - [ ] ventas · Programas de fidelización para negocios pequeños
 - [ ] operacion · Indicadores clave (KPI) que todo negocio pequeño debería medir
 - [ ] digital · Cómo aceptar pagos digitales: datáfono, links de pago y transferencias inmediatas
