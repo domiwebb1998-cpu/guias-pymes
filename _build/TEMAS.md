@@ -35,9 +35,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-12-14 · digital · Página web o solo redes sociales: qué le conviene a tu negocio
 - [x] 2026-12-16 · finanzas · Cómo pedir un crédito para tu negocio y qué evalúan las entidades
 - [x] 2026-12-18 · impuestos · Documento soporte en compras a no obligados a facturar
+- [x] 2026-12-21 · ventas · Programas de fidelización para negocios pequeños
 
 ## Pendientes
-- [ ] ventas · Programas de fidelización para negocios pequeños
 - [ ] operacion · Indicadores clave (KPI) que todo negocio pequeño debería medir
 - [ ] digital · Cómo aceptar pagos digitales: datáfono, links de pago y transferencias inmediatas
 - [ ] impuestos · Declaración de renta de persona natural con negocio: qué incluir
