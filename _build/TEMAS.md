@@ -36,9 +36,9 @@ Se pueden agregar temas nuevos al final. Categorías válidas: finanzas, impuest
 - [x] 2026-12-16 · finanzas · Cómo pedir un crédito para tu negocio y qué evalúan las entidades
 - [x] 2026-12-18 · impuestos · Documento soporte en compras a no obligados a facturar
 - [x] 2026-12-21 · ventas · Programas de fidelización para negocios pequeños
+- [x] 2026-12-23 · operacion · Indicadores clave (KPI) que todo negocio pequeño debería medir
 
 ## Pendientes
-- [ ] operacion · Indicadores clave (KPI) que todo negocio pequeño debería medir
 - [ ] digital · Cómo aceptar pagos digitales: datáfono, links de pago y transferencias inmediatas
 - [ ] impuestos · Declaración de renta de persona natural con negocio: qué incluir
 - [ ] legal · Reglamento interno de trabajo: cuándo es obligatorio y qué debe tener
